@@ -6,8 +6,8 @@
 
 .form-container {
   width: 100%;
-  margin: 2rem auto;
-  max-width: 1000px; 
+  margin: auto;
+  max-width: 1000px;
 }
 .form-grid {
   display: grid;
@@ -19,29 +19,30 @@
   flex-direction: column;
 }
 .form-text h2 {
- color: #2D4FCC; 
- margin-bottom: 1rem;
+  color: #2d4fcc;
+  margin-bottom: 1rem;
 }
 .form-text p {
- color: #444444;
- margin-bottom: 1.8rem;
+  color: #444444;
+  margin-bottom: 1.8rem;
 }
 .form-group label {
   font-weight: 600;
-color: #4B4B4B;
-margin-bottom: 0.5rem;
+  color: #4b4b4b;
+  margin-bottom: 0.5rem;
 }
 .required {
- color: #FF1E1E;
+  color: #ff1e1e;
 }
-.form-group input, textarea {
+.form-group input,
+textarea {
   padding: 0.5rem;
-  border: 1px solid #D9D9D9;
-border-radius: 5px;
-
+  border: 1px solid #d9d9d9;
+  border-radius: 5px;
 }
-.form-group input:focus, textarea:focus {
-  border-color: #2D4FCC;
+.form-group input:focus,
+textarea:focus {
+  border-color: #2d4fcc;
   outline: none;
 }
 .form-group input::placeholder,
@@ -52,22 +53,23 @@ textarea::placeholder {
   color: #888888;
 }
 #submit-btn {
-   display: flex;
+  display: flex;
   align-items: center;
   justify-content: center;
   gap: 12px;
-   background-color: #2D4FCC;
-   color: #FFFFFF !important;
-   width: 15rem;
-   padding: 0.5rem;
-   border-radius: 5px;
-   border: none;
+  background-color: #2d4fcc;
+  color: #ffffff;
+  width: 15rem;
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: none;
+  font-weight: 600;
 }
 #submit-btn:hover {
-  background-color: #243FB8;
+  background-color: #243fb8;
 }
 #submit-btn:focus {
-  outline: 2px solid #A7B7FF;
+  outline: 2px solid #a7b7ff;
   outline-offset: 2px;
 }
 #submit-btn:active {
@@ -92,12 +94,12 @@ textarea::placeholder {
     grid-template-columns: 1fr;
   }
   .form-text {
-  text-align: center;
-}
- .form-group textarea {
+    text-align: center;
+  }
+  .form-group textarea {
     min-height: 100px;
   }
- #submit-btn {
+  #submit-btn {
     width: 100%;
- }
+  }
 }

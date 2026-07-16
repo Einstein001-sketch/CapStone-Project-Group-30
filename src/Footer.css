@@ -3,8 +3,10 @@ main {
 }
 
 footer {
-  height: 270px;
+  min-height: 270px;
   background-color: #051540;
+  padding-bottom: 20px;
+  margin-top: 15px;
 }
 
 h5 {
@@ -50,5 +52,11 @@ h5 {
   color: #ffffff;
   text-align: end;
   justify-content: end;
-  margin: -25px 55px;
+  margin: 25px 55px;
+}
+@media (max-width: 768px) {
+  footer {
+    height: auto;
+    margin-top: 25px;
+  }
 }
